@@ -1,40 +1,7 @@
 {
-  "updated_at": "2026-11-28T16:46:04",
-  "total": 224,
+  "updated_at": "2026-11-29T16:28:04",
+  "total": 223,
   "jobs": [
-    {
-      "id": 3457315972,
-      "title": "数据科学与分析实习（电商方向）",
-      "company": "小红书互联网/游戏/软件/以上",
-      "location": "上海",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_lradkpsafbvg?pcm=pc_SearchList",
-      "keyword": "远程 数据科学",
-      "source": "实习僧",
-      "found_at": "2026-10-29"
-    },
-    {
-      "id": 2599422366,
-      "title": "医学科研实习",
-      "company": "传神素问不限/-",
-      "location": "北京",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_squbejsxnxfa?pcm=pc_SearchList",
-      "keyword": "远程 BI",
-      "source": "实习僧",
-      "found_at": "2026-10-29"
-    },
-    {
-      "id": 819207502,
-      "title": "文案内容整理",
-      "company": "晚舟广告/传媒/公关/展览/以下",
-      "location": "武汉",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_1zksxwcisdwc?pcm=pc_SearchList",
-      "keyword": "远程 BI",
-      "source": "实习僧",
-      "found_at": "2026-10-29"
-    },
     {
       "id": 2931943034,
       "title": "数据分析",
@@ -2465,6 +2432,28 @@
       "keyword": "远程 BI",
       "source": "实习僧",
       "found_at": "2026-11-28"
+    },
+    {
+      "id": 3862196814,
+      "title": "数据分析实习",
+      "company": "百度互联网/游戏/软件/以上",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_m2qzife9us1v?pcm=pc_SearchList",
+      "keyword": "远程 数据分析",
+      "source": "实习僧",
+      "found_at": "2026-11-29"
+    },
+    {
+      "id": 4162536333,
+      "title": " -  ",
+      "company": "字节跳动互联网/游戏/软件/以上",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_ddn2keeurqav?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-11-29"
     }
   ]
 }
