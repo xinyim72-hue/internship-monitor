@@ -1,51 +1,7 @@
 {
-  "updated_at": "2026-12-08T19:45:29",
-  "total": 217,
+  "updated_at": "2026-12-09T20:29:28",
+  "total": 224,
   "jobs": [
-    {
-      "id": 4034152473,
-      "title": "小初语数英-题目录制讲解（居家办公）",
-      "company": "春雨教育教育/培训/-",
-      "location": "天津",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_qsboxfkddjgt?pcm=pc_SearchList",
-      "keyword": "居家办公 数据分析",
-      "source": "实习僧",
-      "found_at": "2026-11-08"
-    },
-    {
-      "id": 330402128,
-      "title": "小初语数英-题目录制讲解（居家办公）",
-      "company": "春雨教育教育/培训/-",
-      "location": "上海",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_g4dbby5dh8s7?pcm=pc_SearchList",
-      "keyword": "居家办公 数据分析",
-      "source": "实习僧",
-      "found_at": "2026-11-08"
-    },
-    {
-      "id": 3984521598,
-      "title": "小初语数英-题目录制讲解（居家办公）",
-      "company": "春雨教育教育/培训/-",
-      "location": "南京",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_fxwo8iy2w9oo?pcm=pc_SearchList",
-      "keyword": "居家办公 数据分析",
-      "source": "实习僧",
-      "found_at": "2026-11-08"
-    },
-    {
-      "id": 794709732,
-      "title": "小红书获客运营专员",
-      "company": "维度科技互联网/游戏/软件/-",
-      "location": "威海",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_fry6byaxk7gu?pcm=pc_SearchList",
-      "keyword": "远程 BI",
-      "source": "实习僧",
-      "found_at": "2026-11-08"
-    },
     {
       "id": 277279310,
       "title": "代驾事业部-（）数据分析实习",
@@ -2388,6 +2344,127 @@
       "keyword": "远程 BI",
       "source": "实习僧",
       "found_at": "2026-12-08"
+    },
+    {
+      "id": 1998168664,
+      "title": "数据分析实习岗（留学背景）",
+      "company": "易五网络金融/经济/投资/财会/-",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_mo6iisql6n3t?pcm=pc_SearchList",
+      "keyword": "远程 数据分析",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 1326929583,
+      "title": "数据分析实习",
+      "company": "NNIT互联网/游戏/软件/-",
+      "location": "天津",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_e5aobicu5zpi?pcm=pc_SearchList",
+      "keyword": "远程 数据分析",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 3402725686,
+      "title": "临床数据科学与医疗信息化实习",
+      "company": "广西睿医科技医疗/健康/制药/生物/以下",
+      "location": "武汉",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_5b3mnxxdibav?pcm=pc_SearchList",
+      "keyword": "远程 数据科学",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 1207187582,
+      "title": "数据科学实习 - 抖音电商",
+      "company": "字节跳动互联网/游戏/软件/以上",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_sr3vr9nogn7s?pcm=pc_SearchList",
+      "keyword": "远程 数据科学",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 2072192254,
+      "title": "数据采集及标注",
+      "company": "联想天津电子/通信/硬件/-",
+      "location": "天津",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_nnxwc6yrskws?pcm=pc_SearchList",
+      "keyword": "远程 数据运营",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 12359352,
+      "title": "商业化数据分析实习",
+      "company": "小红书互联网/游戏/软件/以上",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_pojg1fczbuj1?pcm=pc_SearchList",
+      "keyword": "远程 商业分析",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 2255896599,
+      "title": "商业分析实习-【电商】（北京）",
+      "company": "快手互联网/游戏/软件/以上",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_fjyptjrj0diy?pcm=pc_SearchList",
+      "keyword": "远程 商业分析",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 656248275,
+      "title": "新媒体运营实习",
+      "company": "复星锐正资本金融/经济/投资/财会/-",
+      "location": "深圳",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_fhjskmwqp5dq?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 3618561305,
+      "title": "线上文案编辑",
+      "company": "弘文致远企业服务/咨询/-",
+      "location": "成都",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_7m86hxyxowol?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 4033440006,
+      "title": "线上文字编辑",
+      "company": "弘文致远企业服务/咨询/-",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_mt352nsdsv2o?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
+    },
+    {
+      "id": 3284752474,
+      "title": "实习助理",
+      "company": "泛亚优创文化传媒有限公司不限/少于",
+      "location": "昆明",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_56nn2ybmvqi0?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-09"
     }
   ]
 }
