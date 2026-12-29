@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-28T15:53:51",
-  "total": 163,
+  "updated_at": "2026-12-29T15:59:21",
+  "total": 165,
   "jobs": [
-    {
-      "id": 695729623,
-      "title": " ",
-      "company": "万宝盛华大中华企业服务/咨询/以上",
-      "location": "上海",
-      "salary": "",
-      "link": "https://www.shixiseng.com/intern/inn_ve5aqsvcv7lz?pcm=pc_SearchList",
-      "keyword": "远程 BI",
-      "source": "实习僧",
-      "found_at": "2026-11-28"
-    },
     {
       "id": 3862196814,
       "title": "数据分析实习",
@@ -1794,6 +1783,39 @@
       "keyword": "远程 BI",
       "source": "实习僧",
       "found_at": "2026-12-28"
+    },
+    {
+      "id": 514938185,
+      "title": "数据分析实习（分析组）",
+      "company": "得物App互联网/游戏/软件/以上",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_jms409eitobz?pcm=pc_SearchList",
+      "keyword": "远程 数据运营",
+      "source": "实习僧",
+      "found_at": "2026-12-29"
+    },
+    {
+      "id": 1296481753,
+      "title": "商业分析实习",
+      "company": "百度互联网/游戏/软件/以上",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_qdmeozqbt8ez?pcm=pc_SearchList",
+      "keyword": "远程 商业分析",
+      "source": "实习僧",
+      "found_at": "2026-12-29"
+    },
+    {
+      "id": 1095617771,
+      "title": "社群运营专员（长期线上实习）",
+      "company": "制趣玩家互联网/游戏/软件/-",
+      "location": "深圳",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_z8lkbvcoiian?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-29"
     }
   ]
 }
