@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T15:45:14",
-  "total": 165,
+  "updated_at": "2026-12-31T15:48:02",
+  "total": 168,
   "jobs": [
     {
       "id": 2931943034,
@@ -1816,6 +1816,39 @@
       "keyword": "远程 数据运营",
       "source": "实习僧",
       "found_at": "2026-12-30"
+    },
+    {
+      "id": 1783196084,
+      "title": "数据分析实习-【商业化】",
+      "company": "快手互联网/游戏/软件/以上",
+      "location": "杭州",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_sbdoid8jh0dw?pcm=pc_SearchList",
+      "keyword": "远程 商业分析",
+      "source": "实习僧",
+      "found_at": "2026-12-31"
+    },
+    {
+      "id": 3480244762,
+      "title": "居家数据质检标注评测员",
+      "company": "猎达人力企业服务/咨询/-",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_9yryhfsipf86?pcm=pc_SearchList",
+      "keyword": "居家办公 数据分析",
+      "source": "实习僧",
+      "found_at": "2026-12-31"
+    },
+    {
+      "id": 4162536333,
+      "title": " -  ",
+      "company": "字节跳动互联网/游戏/软件/以上",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_ddn2keeurqav?pcm=pc_SearchList",
+      "keyword": "远程 BI",
+      "source": "实习僧",
+      "found_at": "2026-12-31"
     }
   ]
 }
