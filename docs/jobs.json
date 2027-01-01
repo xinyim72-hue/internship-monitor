@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:48:02",
-  "total": 168,
+  "updated_at": "2027-01-01T15:59:00",
+  "total": 175,
   "jobs": [
     {
       "id": 2931943034,
@@ -1849,6 +1849,83 @@
       "keyword": "远程 BI",
       "source": "实习僧",
       "found_at": "2026-12-31"
+    },
+    {
+      "id": 2028000422,
+      "title": "数据分析实习",
+      "company": "博睿盛伦国际咨询企业服务/咨询/-",
+      "location": "济南",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_ku5ya4smr3ve?pcm=pc_SearchList",
+      "keyword": "远程 数据分析",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 1717100991,
+      "title": "数据分析实习",
+      "company": "希捷科技电子/通信/硬件/以上",
+      "location": "无锡",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_766nffli7qw5?pcm=pc_SearchList",
+      "keyword": "远程 数据分析",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 3228959510,
+      "title": "数据科学与分析实习（算法/用户增长）",
+      "company": "小红书互联网/游戏/软件/以上",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_pu65agbmqieo?pcm=pc_SearchList",
+      "keyword": "远程 数据科学",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 1655732124,
+      "title": "数据科学与分析实习（算法/用户增长）",
+      "company": "小红书互联网/游戏/软件/以上",
+      "location": "上海",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_zteh23zm3as7?pcm=pc_SearchList",
+      "keyword": "远程 数据科学",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 1773828020,
+      "title": "数据科学与分析实习（算法/用户增长）",
+      "company": "小红书互联网/游戏/软件/以上",
+      "location": "深圳",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_d6xeazbo1nkq?pcm=pc_SearchList",
+      "keyword": "远程 数据科学",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 2656004079,
+      "title": "数据分析实习",
+      "company": "CityDNA互联网/游戏/软件/-",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_zupvnnc8sjly?pcm=pc_SearchList",
+      "keyword": "居家办公 数据分析",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
+    },
+    {
+      "id": 3289936091,
+      "title": "数据分析实习",
+      "company": "北京大数据研究院公共事业/NGO/政府/-",
+      "location": "北京",
+      "salary": "",
+      "link": "https://www.shixiseng.com/intern/inn_xypb4ywi45ih?pcm=pc_SearchList",
+      "keyword": "居家办公 数据分析",
+      "source": "实习僧",
+      "found_at": "2027-01-01"
     }
   ]
 }
